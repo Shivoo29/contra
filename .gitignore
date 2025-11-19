@@ -1,1 +1,30 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Game specific
+*.log
+
+# Future development assets (original ignore entry)
 /home/codemaster29/Documents/Coding_Stuff/Operations_on_Python/contra/future_dev_updates
